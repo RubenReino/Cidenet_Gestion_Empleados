@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Cidenet.GetionEmpleados.Datos/Cidenet.GetionEmpleados.Datos.csproj" Id="09c7518c-9ae9-4571-8879-8b2388dd8698" />
+  <Project Path="Cidenet.GetionEmpleados.Dominio/Cidenet.GetionEmpleados.Dominio.csproj" Id="be00e20d-322b-4832-9b14-bdd53a0caf5f" />
+  <Project Path="Cidenet.GetionEmpleados.Negocio/Cidenet.GetionEmpleados.Negocio.csproj" Id="8b4917ed-f09e-42a0-8812-291838c0b597" />
+  <Project Path="Cidenet.GetionEmpleados.UI/Cidenet.GetionEmpleados.UI.csproj" Id="81beb2d4-dbfe-40a3-b2e2-0881239f3c8b" />
+</Solution>

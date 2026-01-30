@@ -1,0 +1,6 @@
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Dominio\bin\Debug\Cidenet.GetionEmpleados.Dominio.dll
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Dominio\bin\Debug\Cidenet.GetionEmpleados.Dominio.pdb
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Dominio\obj\Debug\Cidenet.GetionEmpleados.Dominio.csproj.AssemblyReference.cache
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Dominio\obj\Debug\Cidenet.GetionEmpleados.Dominio.csproj.CoreCompileInputs.cache
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Dominio\obj\Debug\Cidenet.GetionEmpleados.Dominio.dll
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Dominio\obj\Debug\Cidenet.GetionEmpleados.Dominio.pdb

@@ -1,0 +1,11 @@
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\bin\Debug\Cidenet.GetionEmpleados.Negocio.dll
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\bin\Debug\Cidenet.GetionEmpleados.Negocio.pdb
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\bin\Debug\Cidenet.GetionEmpleados.Datos.dll
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\bin\Debug\Cidenet.GetionEmpleados.Dominio.dll
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\bin\Debug\Cidenet.GetionEmpleados.Datos.pdb
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\bin\Debug\Cidenet.GetionEmpleados.Dominio.pdb
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\obj\Debug\Cidenet.GetionEmpleados.Negocio.csproj.AssemblyReference.cache
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\obj\Debug\Cidenet.GetionEmpleados.Negocio.csproj.CoreCompileInputs.cache
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\obj\Debug\Cidenet..931D5F8F.Up2Date
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\obj\Debug\Cidenet.GetionEmpleados.Negocio.dll
+C:\Users\RUBEN\Desktop\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados\Cidenet.GetionEmpleados.Negocio\obj\Debug\Cidenet.GetionEmpleados.Negocio.pdb
